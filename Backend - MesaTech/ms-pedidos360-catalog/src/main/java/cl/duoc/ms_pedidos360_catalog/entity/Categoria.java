@@ -10,4 +10,7 @@ public class Categoria {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String nombre;
+
+    /** Prioridad de la categoría (Baja, Media o Alta), tal como la envía el formulario de React. */
+    private String prioridad;
 }
