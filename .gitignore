@@ -1,0 +1,9 @@
+target/
+node_modules/
+build/
+.idea/
+*.iml
+.env
+*.pem
+secrets.env
+config.env

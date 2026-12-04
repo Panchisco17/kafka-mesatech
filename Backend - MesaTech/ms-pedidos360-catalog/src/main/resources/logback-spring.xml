@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+    <include resource="org/springframework/boot/logging/logback/console-appender.xml"/>
+
+    <!-- Una línea JSON por operación Kafka (artefacto operativo de la EP3) -->
+    <appender name="OPERACION_FILE" class="ch.qos.logback.core.FileAppender">
+        <file>${OPERACION_LOG_FILE:-logs/operacion.jsonl}</file>
+        <append>true</append>
+        <encoder>
+            <pattern>%msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <logger name="operacion" level="INFO" additivity="true">
+        <appender-ref ref="OPERACION_FILE"/>
+    </logger>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+</configuration>

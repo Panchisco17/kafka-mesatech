@@ -1,0 +1,8 @@
+{
+  "eventId": "0c9d7e21-5b64-4a3f-8e12-6f4b9a2c7d22",
+  "fechaEvento": "2026-12-04T15:31:00Z",
+  "solicitudId": 1001,
+  "categoria": "Bases de Datos",
+  "prioridad": "URGENTE",
+  "usuarioSolicitante": "cliente.prueba@mesatech.cl"
+}
